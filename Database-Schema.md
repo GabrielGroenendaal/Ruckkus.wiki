@@ -107,6 +107,7 @@
   * `messages`
   * `pinned_messages`
 
+***
 
 ### `roles`
 | Column Name      | Data Type | Details |
