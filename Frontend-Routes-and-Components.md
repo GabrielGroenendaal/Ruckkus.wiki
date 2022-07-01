@@ -1,23 +1,23 @@
 * `/`
   * `splash`
 * `/login`
-* * `SessionForm`
+  * `SessionForm`
 * `/signup`
-* * `SessionForm`
+  * `SessionForm`
 * `/home`
-* * `ServerIndex`
+  * `ServerIndex`
 * `/servers/new`
-* * `ServerForm`
+  * `ServerForm`
 * `/servers/:serverId/edit`
-* * `ServerForm`
+  * `ServerForm`
 * `/servers/:serverId`
-* * `MessageIndex`
-* * `ChannelIndex`
+  * `MessageIndex`
+  * `ChannelIndex`
 * `/channels/new`
-* * `ChannelForm`
+  * `ChannelForm`
 * `/channels/:channelId/edit`
-* * `ChannelForm`
+  * `ChannelForm`
 * `/messages/new`
-* * `MessageForm`
+  * `MessageForm`
 * `/messages/:messageId/edit`
-* * `MessageForm`
+  * `MessageForm`
